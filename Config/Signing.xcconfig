@@ -1,0 +1,4 @@
+// Signing team. The app group ID is derived from it, so the app and the
+// widget must always be signed by the same team.
+DEVELOPMENT_TEAM = FQ2PL4S95D
+CODE_SIGN_STYLE = Automatic

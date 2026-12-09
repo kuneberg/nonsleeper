@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="3300" height="2200">
+ <g id="Notes">
+  <rect height="2200" id="artboard" style="fill:white;opacity:1" width="3300" x="0" y="0"/>
+  <text id="template-version" style="stroke:none;fill:black;font-family:sans-serif;font-size:13;text-anchor:end;" transform="matrix(1 0 0 1 3036 1933)">Template v.3.0</text>
+ </g>
+ <g id="Guides">
+  <line id="Baseline-S" style="fill:none;stroke:#27AAE1;opacity:1;stroke-width:0.5;" x1="263" x2="3036" y1="696" y2="696"/>
+  <line id="Capline-S" style="fill:none;stroke:#27AAE1;opacity:1;stroke-width:0.5;" x1="263" x2="3036" y1="625.54" y2="625.54"/>
+  <line id="Baseline-L" style="fill:none;stroke:#27AAE1;opacity:1;stroke-width:0.5;" x1="263" x2="3036" y1="1556" y2="1556"/>
+  <line id="Capline-L" style="fill:none;stroke:#27AAE1;opacity:1;stroke-width:0.5;" x1="263" x2="3036" y1="1485.54" y2="1485.54"/>
+  <line id="Baseline-M" style="fill:none;stroke:#27AAE1;opacity:1;stroke-width:0.5;" x1="263" x2="3036" y1="1126.0" y2="1126.0"/>
+  <line id="Capline-M" style="fill:none;stroke:#27AAE1;opacity:1;stroke-width:0.5;" x1="263" x2="3036" y1="1055.54" y2="1055.54"/>
+  <line id="left-margin-Regular-M" style="fill:none;stroke:#00AEEF;stroke-width:0.5;opacity:1.0;" x1="1400.0" x2="1400.0" y1="1030" y2="1150"/>
+  <line id="right-margin-Regular-M" style="fill:none;stroke:#00AEEF;stroke-width:0.5;opacity:1.0;" x1="1508.0" x2="1508.0" y1="1030" y2="1150"/>
+ </g>
+ <g id="Symbols">
+  <g id="Regular-M" transform="matrix(1 0 0 1 1400.0 1126.0)">
+   <path d="M22.00 -50.00 L86.00 -50.00 C86.00 -20.00 74.00 -6.00 54.00 -6.00 C34.00 -6.00 22.00 -20.00 22.00 -50.00 Z M84.00 -51.00 C92.28 -51.00 99.00 -44.28 99.00 -36.00 C99.00 -27.72 92.28 -21.00 84.00 -21.00 L84.00 -28.00 C88.42 -28.00 92.00 -31.58 92.00 -36.00 C92.00 -40.42 88.42 -44.00 84.00 -44.00 Z M13.00 0.00 L95.00 0.00 C97.76 0.00 100.00 2.24 100.00 5.00 L100.00 5.00 C100.00 7.76 97.76 10.00 95.00 10.00 L13.00 10.00 C10.24 10.00 8.00 7.76 8.00 5.00 L8.00 5.00 C8.00 2.24 10.24 0.00 13.00 0.00 Z M29.78 -58.00 L29.78 -85.88 L29.62 -85.88 L23.15 -80.99 L23.15 -88.91 L29.80 -94.00 L38.09 -94.00 L38.09 -58.00 Z M49.82 -58.00 L49.82 -85.88 L49.67 -85.88 L43.19 -80.99 L43.19 -88.91 L49.84 -94.00 L58.14 -94.00 L58.14 -58.00 Z M63.50 -58.00 L63.50 -94.00 L71.55 -94.00 L71.55 -80.94 L71.71 -80.94 C72.22 -82.42 72.99 -83.56 74.04 -84.35 C75.08 -85.14 76.37 -85.54 77.91 -85.54 C79.36 -85.54 80.59 -85.19 81.62 -84.49 C82.65 -83.79 83.45 -82.80 84.01 -81.52 C84.57 -80.24 84.85 -78.71 84.85 -76.94 L84.85 -58.00 L76.80 -58.00 L76.80 -75.28 C76.80 -76.32 76.60 -77.14 76.19 -77.76 C75.78 -78.37 75.13 -78.68 74.25 -78.68 C73.67 -78.68 73.17 -78.53 72.77 -78.24 C72.37 -77.95 72.06 -77.54 71.86 -77.01 C71.65 -76.48 71.55 -75.85 71.55 -75.14 L71.55 -58.00 Z"/>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,73 @@
+name: NonSleeper
+options:
+  bundleIdPrefix: com.kuneberg
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+configFiles:
+  Debug: Config/Signing.xcconfig
+  Release: Config/Signing.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "9"
+    ENABLE_HARDENED_RUNTIME: YES
+    # Team-prefixed app groups need no provisioning profile on macOS.
+    APP_GROUP_ID: $(DEVELOPMENT_TEAM).com.kuneberg.nonsleeper
+targets:
+  NonSleeper:
+    type: application
+    platform: macOS
+    sources:
+      - NonSleeper
+      - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kuneberg.nonsleeper
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: NonSleeper/Info.plist
+      properties:
+        CFBundleDisplayName: NonSleeper
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSUIElement: true
+        LSApplicationCategoryType: public.app-category.utilities
+        AppGroupIdentifier: $(APP_GROUP_ID)
+        CFBundleURLTypes:
+          - CFBundleURLName: com.kuneberg.nonsleeper
+            CFBundleURLSchemes: [nonsleeper]
+    entitlements:
+      path: NonSleeper/NonSleeper.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - $(APP_GROUP_ID)
+    dependencies:
+      - target: NonSleeperWidget
+  NonSleeperWidget:
+    type: app-extension
+    platform: macOS
+    sources:
+      - NonSleeperWidget
+      - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kuneberg.nonsleeper.widget
+    info:
+      path: NonSleeperWidget/Info.plist
+      properties:
+        CFBundleDisplayName: NonSleeper
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        AppGroupIdentifier: $(APP_GROUP_ID)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: NonSleeperWidget/NonSleeperWidget.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.application-groups:
+          - $(APP_GROUP_ID)
